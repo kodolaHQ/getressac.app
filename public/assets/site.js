@@ -18,15 +18,23 @@ for (const button of document.querySelectorAll('.theme')) {
 }
 
 // Aura picker: the same five auras as the app; Aube is the default (no data-aura).
+// Pictures shot in each aura: data-aura-src / data-aura-poster hold the path with {aura}; the HTML's own src is Aube (no JS).
+const showAura = (id) => {
+  for (const el of document.querySelectorAll('[data-aura-src]')) el.src = el.dataset.auraSrc.replace('{aura}', id);
+  for (const el of document.querySelectorAll('[data-aura-poster]')) el.poster = el.dataset.auraPoster.replace('{aura}', id);
+};
 const auraButtons = document.querySelectorAll('.auras button');
 const pressAura = (id) => auraButtons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.aura === id)));
-pressAura(document.documentElement.dataset.aura || 'aube');
+const startAura = document.documentElement.dataset.aura || 'aube';
+pressAura(startAura);
+if (startAura !== 'aube') showAura(startAura);
 for (const button of auraButtons) {
   button.addEventListener('click', () => {
     const id = button.dataset.aura;
     if (id === 'aube') delete document.documentElement.dataset.aura;
     else document.documentElement.dataset.aura = id;
     pressAura(id);
+    showAura(id);
     try { localStorage.setItem('aura', id); } catch {}
   });
 }
