@@ -49,3 +49,8 @@ for (const input of document.querySelectorAll('.pp input')) {
     tag.ping = setTimeout(() => tag.classList.remove('ping'), 160);
   });
 }
+
+// Shortcuts as the app shows them: ⌘ / ⌃ on a Mac, Ctrl on a PC (Linux, Windows).
+if (!/mac|iphone|ipad/i.test(navigator.userAgentData?.platform || navigator.platform)) {
+  for (const k of document.querySelectorAll('kbd[data-pc]')) k.textContent = k.dataset.pc;
+}

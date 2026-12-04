@@ -169,3 +169,4 @@ footer .made img { height: 28px; width: auto; }
 .top nav a.star:hover { border-color: var(--accent); }
 .top nav a.star:active { transform: scale(.97); }
 @media (max-width: 420px) { .top nav { gap: 12px; } }
+kbd { font: inherit; }
