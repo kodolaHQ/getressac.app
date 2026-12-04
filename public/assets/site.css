@@ -86,14 +86,11 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .auras button:active { transform: scale(.97); }
 .auras button[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--accent); }
 
-/* Forms */
-.quick { display: flex; gap: 8px; max-width: 480px; flex-wrap: wrap; }
-.quick input { flex: 1 1 220px; }
-input[type=email], input[type=text], select {
-  font: inherit; font-size: 16px; color: var(--text); background: var(--glass); backdrop-filter: blur(16px);
-  border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; min-height: 48px; width: 100%;
-}
+/* Buttons */
+.quick { display: flex; gap: 8px; flex-wrap: wrap; }
+.card .quick { margin-top: 16px; }
 .btn {
+  display: inline-flex; align-items: center; text-decoration: none;
   font: 600 16px/1 var(--font-ui); color: var(--accent-ink); background: var(--accent); border: 0; border-radius: 12px;
   padding: 0 20px; min-height: 48px; cursor: pointer; transition: transform var(--tap), filter var(--tap);
 }
@@ -116,22 +113,7 @@ section { padding: 72px 0; }
 .card p { margin: 0; color: var(--text-muted); font-size: 15px; }
 .section-title { font-size: clamp(30px, 4vw, 44px); }
 
-/* Full invite form */
-.invite { background: var(--sheet); border: 1px solid var(--border); border-radius: 20px; padding: clamp(20px, 4vw, 40px); max-width: 640px; }
-.invite h2 { font-size: clamp(30px, 4vw, 40px); margin-bottom: 8px; }
-.field { margin-top: 20px; }
-.field > label, fieldset legend { display: block; font-weight: 600; font-size: 15px; margin-bottom: 8px; }
-.field .opt { font-weight: 400; color: var(--text-muted); }
-fieldset { border: 0; padding: 0; margin: 20px 0 0; }
-.choices { display: flex; flex-wrap: wrap; gap: 8px; }
-.choices label { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 999px; cursor: pointer; font-size: 15px; transition: transform var(--tap); }
-.choices label:active { transform: scale(.97); }
-.choices input { accent-color: var(--accent); margin: 0; }
-.choices label:has(input:checked) { border-color: var(--accent); }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.cf-turnstile { margin-top: 20px; min-height: 65px; }
 .note { font-size: 14px; color: var(--text-muted); margin: 16px 0 0; }
-.invite .btn { margin-top: 20px; width: 100%; }
 
 /* Footer */
 footer { border-top: 1px solid var(--border); padding: 32px 0 48px; font-size: 14px; color: var(--text-muted); }

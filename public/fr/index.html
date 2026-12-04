@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ressac — un navigateur qui grandit avec toi</title>
-<meta name="description" content="Ressac est un navigateur macOS sobre, basé sur Firefox. L'IA quand tu en as besoin. Bêta fermée, open source.">
+<meta name="description" content="Ressac est un navigateur sobre pour macOS et Linux, basé sur Firefox. L'IA quand tu en as besoin. Bêta publique, open source.">
 <link rel="alternate" hreflang="en" href="https://getressac.app/">
 <link rel="alternate" hreflang="fr" href="https://getressac.app/fr/">
 <link rel="icon" href="/favicon.png">
@@ -17,7 +17,6 @@
 <script>try{const t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;const a=localStorage.getItem("aura");if(/^(lagon|verger|glacier|braise)$/.test(a))document.documentElement.dataset.aura=a}catch{}</script>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -36,11 +35,8 @@
     <main>
       <h1>Un navigateur qui grandit avec toi.</h1>
       <p class="lede">Sobre au départ, l'IA quand tu en as besoin.</p>
-      <form class="quick" action="/fr/#invite" method="get">
-        <input id="quick-email" type="email" name="email" placeholder="toi@email.com" autocomplete="email" aria-label="E-mail" required>
-        <button class="btn" type="submit">Demander une invitation</button>
-      </form>
-      <p class="tag">Bêta fermée · macOS 13.3+ · Apple Silicon · open source</p>
+      <p class="quick"><a class="btn" href="#download">Télécharger Ressac</a></p>
+      <p class="tag">Bêta publique sur macOS · alpha sur Linux · open source</p>
       <div class="auras" role="group" aria-label="Aura"><span>Aura</span><button type="button" data-aura="aube" aria-label="Aube" title="Aube" aria-pressed="true" style="background:linear-gradient(135deg,#FF9F7A,#FF6F91 50%,#FFD36E)"></button><button type="button" data-aura="lagon" aria-label="Lagon" title="Lagon" aria-pressed="false" style="background:linear-gradient(135deg,#4FD1C5,#3B8BEB 50%,#B7F0D8)"></button><button type="button" data-aura="verger" aria-label="Verger" title="Verger" aria-pressed="false" style="background:linear-gradient(135deg,#A3D977,#2F9E6E 50%,#F2E27D)"></button><button type="button" data-aura="glacier" aria-label="Glacier" title="Glacier" aria-pressed="false" style="background:linear-gradient(135deg,#9CC3FF,#7FE0F0 50%,#E8D9FF)"></button><button type="button" data-aura="braise" aria-label="Braise" title="Braise" aria-pressed="false" style="background:linear-gradient(135deg,#FF7A45,#E8384F 50%,#FFB86B)"></button></div>
     </main>
   </div>
@@ -92,8 +88,8 @@
   <section aria-labelledby="open-title">
     <h2 id="open-title" class="section-title">Local et ouvert.</h2>
     <div class="cards">
-      <div class="card"><h3>Pas de compte</h3><p>Rien à créer. Ta navigation reste sur ton Mac.</p></div>
-      <div class="card"><h3>Ton IA, ton choix</h3><p>L'IA est éteinte tant que tu ne l'allumes pas. Ton propre compte Claude ou ChatGPT. La recherche dans ton historique tourne sur de petits modèles, sur ton Mac.</p></div>
+      <div class="card"><h3>Pas de compte</h3><p>Rien à créer. Ta navigation reste sur ton ordinateur.</p></div>
+      <div class="card"><h3>Ton IA, ton choix</h3><p>L'IA est éteinte tant que tu ne l'allumes pas. Ton propre compte Claude ou ChatGPT. La recherche dans ton historique tourne sur un petit modèle, sur ton ordinateur.</p></div>
       <div class="card"><h3>Open source</h3><p>Basé sur Firefox, publié sur GitHub sous licence MPL 2.0.</p></div>
     </div>
   </section>
@@ -101,59 +97,19 @@
   <section aria-labelledby="need-title">
     <h2 id="need-title" class="section-title">Ce qu'il te faut.</h2>
     <div class="cards">
-      <div class="card"><h3>Pour naviguer</h3><p>Un Mac Apple Silicon, sous macOS 13.3 ou plus récent. 8 Go suffisent : Ressac y économise la mémoire.</p></div>
-      <div class="card"><h3>Pour l'agent</h3><p>Un compte Claude ou ChatGPT, ou une clé d'API. Rien d'autre à installer : Ressac télécharge la petite machine isolée de l'agent (environ 500 Mo) au premier usage.</p></div>
-      <div class="card"><h3>Pour l'IA locale</h3><p>Rien à installer. Quand tu actives l'IA, Ressac télécharge une fois ses deux petits modèles (environ 1,4 Go).</p></div>
+      <div class="card"><h3>Pour naviguer</h3><p>Un Mac Apple Silicon, sous macOS 13.3 ou plus récent. Ou Linux (x86_64 ou aarch64), Ubuntu 22.04 ou plus récent. 8 Go suffisent.</p></div>
+      <div class="card"><h3>Pour l'agent</h3><p>Un compte Claude ou ChatGPT, ou une clé d'API. Rien d'autre à installer : Ressac télécharge la petite machine isolée de l'agent (environ 450 Mo) au premier usage. Sur Linux, il lui faut KVM.</p></div>
+      <div class="card"><h3>Pour l'IA locale</h3><p>Rien à installer. Quand tu actives l'IA, Ressac télécharge une fois son petit modèle de recherche (334 Mo).</p></div>
     </div>
   </section>
 
-  <section id="invite" aria-labelledby="invite-title">
-    <form class="invite" action="/api/invite" method="post">
-      <h2 id="invite-title">Demander une invitation.</h2>
-      <p class="muted">Une vingtaine de places, choisies à la main. On t'écrit si tu es retenu·e.</p>
-
-      <div class="field">
-        <label for="email">E-mail</label>
-        <input id="email" type="email" name="email" autocomplete="email" maxlength="254" required>
-      </div>
-
-      <fieldset>
-        <legend>Tu viens d'où ?</legend>
-        <div class="choices">
-          <label><input type="radio" name="origin" value="arc" required> <span class="logo" style="--logo:url(/assets/browsers/arc.svg)" aria-hidden="true"></span> Arc</label>
-          <label><input type="radio" name="origin" value="zen"> <span class="logo" style="--logo:url(/assets/browsers/zen.svg)" aria-hidden="true"></span> Zen</label>
-          <label><input type="radio" name="origin" value="chrome"> <span class="logo" style="--logo:url(/assets/browsers/chrome.svg)" aria-hidden="true"></span> Chrome</label>
-          <label><input type="radio" name="origin" value="firefox"> <span class="logo" style="--logo:url(/assets/browsers/firefox.svg)" aria-hidden="true"></span> Firefox</label>
-          <label><input type="radio" name="origin" value="other"> Autre chose</label>
-        </div>
-      </fieldset>
-
-      <div class="field">
-        <label for="chip">Ton Mac <span class="opt">(facultatif)</span></label>
-        <div class="pair">
-          <select id="chip" name="chip" aria-label="Puce">
-            <option value="">Puce — je ne sais pas</option>
-            <option value="m1">M1</option><option value="m2">M2</option><option value="m3">M3</option><option value="m4">M4</option><option value="m5">M5</option>
-          </select>
-          <select name="memory" aria-label="Mémoire">
-            <option value="">Mémoire — je ne sais pas</option>
-            <option value="8">8 Go</option><option value="16">16 Go</option><option value="24">24 Go</option><option value="32">32 Go</option>
-            <option value="48">48 Go</option><option value="64">64 Go</option><option value="96">96 Go</option><option value="128">128 Go ou plus</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="field">
-        <label for="hope">Qu'attends-tu de Ressac ? <span class="opt">(facultatif)</span></label>
-        <input id="hope" type="text" name="hope" maxlength="280">
-      </div>
-
-      <input type="hidden" name="lang" value="fr">
-      <div class="cf-turnstile" data-sitekey="0x4AAAAAAGArDxgfhnQuPuFQ"></div>
-      <button class="btn" type="submit">Demander une invitation</button>
-      <noscript><p class="note">La vérification anti-robots a besoin de JavaScript : active-le pour envoyer le formulaire.</p></noscript>
-      <p class="note">Tes réponses servent uniquement à choisir et contacter les testeurs. <a href="/fr/confidentialite.html">Confidentialité</a></p>
-    </form>
+  <section id="download" aria-labelledby="download-title">
+    <h2 id="download-title" class="section-title">Installer Ressac.</h2>
+    <div class="cards">
+      <div class="card"><h3>macOS · bêta</h3><p>Le DMG, signé et notarié par Apple. macOS 13.3 ou plus récent, Apple Silicon.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Télécharger pour Mac</a></p></div>
+      <div class="card"><h3>Linux · alpha</h3><p>L'AppImage, pour x86_64 ou aarch64. Attends-toi à quelques aspérités. Mises à jour via AppImageUpdate, Gear Lever ou AppImageLauncher.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Télécharger pour Linux</a></p></div>
+    </div>
+    <p class="note">Gratuit et open source. Ressac se met ensuite à jour tout seul. Pendant la bêta, il envoie des rapports de plantage (sans les adresses des pages) pour corriger les bugs ; tu peux couper ça dans Réglages › Confidentialité.</p>
   </section>
 </div>
 
