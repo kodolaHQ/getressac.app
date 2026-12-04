@@ -164,3 +164,8 @@ footer .made img { height: 28px; width: auto; }
 @media (max-width: 560px) { .pp { grid-template-columns: 1fr; } .pp-agent { border-left: 0; border-top: 1px solid var(--border); } }
 @media (prefers-reduced-motion: reduce) { .pp-tag { transition: none; } .pp-tag.ping { transform: none; box-shadow: none; } }
 .pp + .note { margin-top: 12px; }
+.top nav a.star { display: inline-flex; align-items: center; gap: 6px; color: var(--text); border: 1px solid var(--border); background: var(--glass); border-radius: 999px; padding: 6px 12px; transition: transform var(--tap); }
+.top nav a.star svg { color: var(--accent); }
+.top nav a.star:hover { border-color: var(--accent); }
+.top nav a.star:active { transform: scale(.97); }
+@media (max-width: 420px) { .top nav { gap: 12px; } }
