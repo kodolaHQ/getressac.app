@@ -79,8 +79,24 @@
         <h2>It uses your details. It never sees them.</h2>
         <p>Ressac Passport holds your name, address, phone or IBAN. The agent reads labels in their place, and each value only goes to the sites you chose, after your OK. Click anything on a page to hide it from the agent, and see hatched what it can't see while it works. Your passwords sit behind Touch ID.</p>
       </div>
-      <div class="shot">
-        <video src="/assets/img/passport.mp4" poster="/assets/img/passport-poster.jpg" width="1440" height="810" autoplay muted loop playsinline preload="metadata" aria-label="The passport, shown in the French app: the agent fills a form with your name, address and IBAN but only ever sees labels in their place."></video>
+      <div>
+        <div class="pp">
+          <div>
+          <h3>Your passport</h3>
+          <label for="pp-nom">Name</label><input id="pp-nom" value="Sam Taylor" autocomplete="off" spellcheck="false">
+          <label for="pp-adresse">Address</label><input id="pp-adresse" value="221 Quay Street, Bordeaux" autocomplete="off" spellcheck="false">
+          <label for="pp-tel">Phone</label><input id="pp-tel" value="+33 6 12 34 56 78" autocomplete="off" spellcheck="false">
+          <label for="pp-iban">IBAN</label><input id="pp-iban" value="FR76 3000 6000 0112 3456 7890 189" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="pp-agent">
+          <h3><span class="pp-dot" aria-hidden="true"></span>What the agent reads</h3>
+          <div class="pp-row">Name</div><div class="pp-slot"><span class="pp-tag" data-for="pp-nom">⟨nom-4k9m2x7p⟩</span></div>
+          <div class="pp-row">Address</div><div class="pp-slot"><span class="pp-tag" data-for="pp-adresse">⟨adresse-q8t3v1zc⟩</span></div>
+          <div class="pp-row">Phone</div><div class="pp-slot"><span class="pp-tag" data-for="pp-tel">⟨tel-7n2r5w0h⟩</span></div>
+          <div class="pp-row">IBAN</div><div class="pp-slot"><span class="pp-tag" data-for="pp-iban">⟨iban-b6d1y8sa⟩</span></div>
+          </div>
+        </div>
+        <p class="note">Try it: type your real details on the left. The agent only ever gets labels. Nothing leaves this page.</p>
       </div>
     </div>
   </section>

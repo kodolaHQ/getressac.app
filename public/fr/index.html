@@ -79,8 +79,24 @@
         <h2>Il s'en sert. Il ne les connaît pas.</h2>
         <p>Le Passeport Ressac garde ton nom, ton adresse, ton téléphone ou ton IBAN. L'agent lit des étiquettes à leur place, et chaque valeur ne part que vers les sites que tu as choisis, après ton accord. Clique sur une info d'une page pour la cacher à l'agent, et vois hachuré ce qu'il ne voit pas pendant qu'il travaille. Tes mots de passe sont derrière Touch ID.</p>
       </div>
-      <div class="shot">
-        <video src="/assets/img/passport.mp4" poster="/assets/img/passport-poster.jpg" width="1440" height="810" autoplay muted loop playsinline preload="metadata" aria-label="Le passeport : l'agent remplit un formulaire avec ton nom, ton adresse et ton IBAN, mais ne voit que des étiquettes à leur place."></video>
+      <div>
+        <div class="pp">
+          <div>
+          <h3>Ton Passeport</h3>
+          <label for="pp-nom">Nom</label><input id="pp-nom" value="Camille Martin" autocomplete="off" spellcheck="false">
+          <label for="pp-adresse">Adresse</label><input id="pp-adresse" value="12 rue Sainte-Catherine, Bordeaux" autocomplete="off" spellcheck="false">
+          <label for="pp-tel">Téléphone</label><input id="pp-tel" value="06 12 34 56 78" autocomplete="off" spellcheck="false">
+          <label for="pp-iban">IBAN</label><input id="pp-iban" value="FR76 3000 6000 0112 3456 7890 189" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="pp-agent">
+          <h3><span class="pp-dot" aria-hidden="true"></span>Ce que lit l'agent</h3>
+          <div class="pp-row">Nom</div><div class="pp-slot"><span class="pp-tag" data-for="pp-nom">⟨nom-4k9m2x7p⟩</span></div>
+          <div class="pp-row">Adresse</div><div class="pp-slot"><span class="pp-tag" data-for="pp-adresse">⟨adresse-q8t3v1zc⟩</span></div>
+          <div class="pp-row">Téléphone</div><div class="pp-slot"><span class="pp-tag" data-for="pp-tel">⟨tel-7n2r5w0h⟩</span></div>
+          <div class="pp-row">IBAN</div><div class="pp-slot"><span class="pp-tag" data-for="pp-iban">⟨iban-b6d1y8sa⟩</span></div>
+          </div>
+        </div>
+        <p class="note">Essaie : écris tes vraies infos à gauche. L'agent, lui, ne reçoit que des étiquettes. Rien ne quitte cette page.</p>
       </div>
     </div>
   </section>

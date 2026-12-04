@@ -145,3 +145,22 @@ footer .made img { height: 28px; width: auto; }
 .prose h1 { font-size: clamp(36px, 6vw, 56px); margin-bottom: 24px; }
 .prose h2 { font-size: 24px; margin: 36px 0 10px; }
 .prose p, .prose li { color: var(--text-muted); }
+
+/* Passport demo (step 04): the visitor types, the agent's pane only ever shows labels. */
+.pp { display: grid; grid-template-columns: 1fr 1fr; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); background: var(--sheet); box-shadow: 0 24px 60px -24px rgb(60 20 30 / .35); }
+.pp > div { padding: 20px; min-width: 0; }
+.pp h3 { font: 500 12px/1 var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin: 0 0 14px; display: flex; align-items: center; gap: 8px; }
+.pp-agent { background: color-mix(in srgb, var(--sheet) 92%, var(--accent)); border-left: 1px solid var(--border); }
+.pp-agent h3 { color: var(--accent); }
+.pp label, .pp-row { display: block; font-size: 13px; color: var(--text-muted); margin: 12px 0 4px; }
+.pp h3 + label, .pp h3 + .pp-row { margin-top: 0; }
+.pp input { font: inherit; font-size: 15px; color: var(--text); width: 100%; background: transparent; border: 1px solid var(--border); border-radius: 10px; padding: 9px 11px; }
+.pp input:focus { outline: none; border-color: var(--accent); }
+.pp-slot { display: flex; align-items: center; height: 43.25px; }
+.pp-tag { font: 500 13px/1 var(--font-mono); color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); border: 1px dashed color-mix(in srgb, var(--accent) 45%, transparent); padding: 7px 10px; border-radius: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; transition: transform var(--tap), box-shadow var(--tap), opacity var(--tap); }
+.pp-tag.ping { transform: scale(1.06); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); }
+.pp-tag.empty { opacity: .35; }
+.pp-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+@media (max-width: 560px) { .pp { grid-template-columns: 1fr; } .pp-agent { border-left: 0; border-top: 1px solid var(--border); } }
+@media (prefers-reduced-motion: reduce) { .pp-tag { transition: none; } .pp-tag.ping { transform: none; box-shadow: none; } }
+.pp + .note { margin-top: 12px; }

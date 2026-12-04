@@ -30,3 +30,14 @@ for (const button of auraButtons) {
     try { localStorage.setItem('aura', id); } catch {}
   });
 }
+
+// Passport demo: each keystroke pings the agent's label, which never changes; an empty field dims it.
+for (const input of document.querySelectorAll('.pp input')) {
+  const tag = document.querySelector(`.pp-tag[data-for="${input.id}"]`);
+  input.addEventListener('input', () => {
+    tag.classList.toggle('empty', !input.value);
+    tag.classList.add('ping');
+    clearTimeout(tag.ping);
+    tag.ping = setTimeout(() => tag.classList.remove('ping'), 160);
+  });
+}
