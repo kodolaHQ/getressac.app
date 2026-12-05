@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ressac — a browser that grows with you</title>
-<meta name="description" content="Ressac is a calm, minimal browser for macOS and Linux, built on Firefox. Switch on the AI when you need it to take on the hard stuff. Public beta, open source.">
+<meta name="description" content="Ressac is a calm, minimal browser for macOS, Linux and Windows, built on Firefox. Switch on the AI when you need it to take on the hard stuff. Public beta, open source.">
 <link rel="alternate" hreflang="en" href="https://getressac.app/">
 <link rel="alternate" hreflang="fr" href="https://getressac.app/fr/">
 <link rel="icon" href="/favicon.png">
@@ -36,7 +36,7 @@
       <h1>A browser that grows with you.</h1>
       <p class="lede">Calm and minimal out of the box. Switch on the AI when you need it to take on the hard stuff.</p>
       <p class="quick"><a class="btn" href="#download">Download Ressac</a></p>
-      <p class="tag">Public beta on macOS · alpha on Linux · open source</p>
+      <p class="tag">Public beta on macOS · alpha on Linux and Windows · open source</p>
       <div class="auras" role="group" aria-label="Aura"><span>Aura</span><button type="button" data-aura="aube" aria-label="Aube" title="Aube" aria-pressed="true" style="background:linear-gradient(135deg,#FF9F7A,#FF6F91 50%,#FFD36E)"></button><button type="button" data-aura="lagon" aria-label="Lagon" title="Lagon" aria-pressed="false" style="background:linear-gradient(135deg,#4FD1C5,#3B8BEB 50%,#B7F0D8)"></button><button type="button" data-aura="verger" aria-label="Verger" title="Verger" aria-pressed="false" style="background:linear-gradient(135deg,#A3D977,#2F9E6E 50%,#F2E27D)"></button><button type="button" data-aura="glacier" aria-label="Glacier" title="Glacier" aria-pressed="false" style="background:linear-gradient(135deg,#9CC3FF,#7FE0F0 50%,#E8D9FF)"></button><button type="button" data-aura="braise" aria-label="Braise" title="Braise" aria-pressed="false" style="background:linear-gradient(135deg,#FF7A45,#E8384F 50%,#FFB86B)"></button></div>
     </main>
   </div>
@@ -113,8 +113,8 @@
   <section aria-labelledby="need-title">
     <h2 id="need-title" class="section-title">What you need.</h2>
     <div class="cards">
-      <div class="card"><h3>To browse</h3><p>A Mac with Apple Silicon, on macOS 13.3 or later. Or Linux on x86_64, Ubuntu 22.04 or newer. 8 GB is enough.</p></div>
-      <div class="card"><h3>For the agent</h3><p>A Claude or ChatGPT account, or an API key. Nothing else to install: Ressac downloads the agent's small sandboxed machine (about 450 MB) at first use. On Linux it needs KVM.</p></div>
+      <div class="card"><h3>To browse</h3><p>A Mac with Apple Silicon, on macOS 13.3 or later. Or Linux on x86_64, Ubuntu 22.04 or newer. Or Windows 11 on x86_64. 8 GB is enough.</p></div>
+      <div class="card"><h3>For the agent</h3><p>A Claude or ChatGPT account, or an API key. Nothing else to install: Ressac downloads the agent's small sandboxed machine (about 450 MB) at first use. On Linux it needs KVM; on Windows, Hyper-V, so Windows 11 Pro, Enterprise or Education (Ressac offers to turn it on).</p></div>
       <div class="card"><h3>For local AI</h3><p>Nothing to install. When you switch AI on, Ressac downloads its small search model once (334 MB).</p></div>
     </div>
   </section>
@@ -124,8 +124,9 @@
     <div class="cards">
       <div class="card"><h3>macOS · beta</h3><p>The DMG, signed and notarized by Apple. macOS 13.3 or later, Apple Silicon.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Download for Mac</a></p></div>
       <div class="card"><h3>Linux · alpha</h3><p>The AppImage, for x86_64 (Intel or AMD). Expect rough edges. It updates through AppImageUpdate, Gear Lever or AppImageLauncher.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Download for Linux</a></p></div>
+      <div class="card"><h3>Windows · alpha</h3><p>The installer, for Windows 11 on x86_64. Not signed yet: SmartScreen warns, choose More info › Run anyway. No automatic updates yet: install the next version over the last.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Download for Windows</a></p></div>
     </div>
-    <p class="note">Free and open source. Ressac then updates itself. During the beta it sends crash reports (without page addresses) to fix bugs; turn it off in Settings › Privacy.</p>
+    <p class="note">Free and open source. Ressac then updates itself (on Windows, not yet). During the beta it sends crash reports (without page addresses) to fix bugs; turn it off in Settings › Privacy.</p>
   </section>
 </div>
 

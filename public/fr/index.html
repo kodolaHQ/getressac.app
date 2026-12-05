@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ressac — un navigateur qui grandit avec toi</title>
-<meta name="description" content="Ressac est un navigateur sobre pour macOS et Linux, basé sur Firefox. L'IA quand tu en as besoin. Bêta publique, open source.">
+<meta name="description" content="Ressac est un navigateur sobre pour macOS, Linux et Windows, basé sur Firefox. L'IA quand tu en as besoin. Bêta publique, open source.">
 <link rel="alternate" hreflang="en" href="https://getressac.app/">
 <link rel="alternate" hreflang="fr" href="https://getressac.app/fr/">
 <link rel="icon" href="/favicon.png">
@@ -36,7 +36,7 @@
       <h1>Un navigateur qui grandit avec toi.</h1>
       <p class="lede">Sobre au départ, l'IA quand tu en as besoin.</p>
       <p class="quick"><a class="btn" href="#download">Télécharger Ressac</a></p>
-      <p class="tag">Bêta publique sur macOS · alpha sur Linux · open source</p>
+      <p class="tag">Bêta publique sur macOS · alpha sur Linux et Windows · open source</p>
       <div class="auras" role="group" aria-label="Aura"><span>Aura</span><button type="button" data-aura="aube" aria-label="Aube" title="Aube" aria-pressed="true" style="background:linear-gradient(135deg,#FF9F7A,#FF6F91 50%,#FFD36E)"></button><button type="button" data-aura="lagon" aria-label="Lagon" title="Lagon" aria-pressed="false" style="background:linear-gradient(135deg,#4FD1C5,#3B8BEB 50%,#B7F0D8)"></button><button type="button" data-aura="verger" aria-label="Verger" title="Verger" aria-pressed="false" style="background:linear-gradient(135deg,#A3D977,#2F9E6E 50%,#F2E27D)"></button><button type="button" data-aura="glacier" aria-label="Glacier" title="Glacier" aria-pressed="false" style="background:linear-gradient(135deg,#9CC3FF,#7FE0F0 50%,#E8D9FF)"></button><button type="button" data-aura="braise" aria-label="Braise" title="Braise" aria-pressed="false" style="background:linear-gradient(135deg,#FF7A45,#E8384F 50%,#FFB86B)"></button></div>
     </main>
   </div>
@@ -113,8 +113,8 @@
   <section aria-labelledby="need-title">
     <h2 id="need-title" class="section-title">Ce qu'il te faut.</h2>
     <div class="cards">
-      <div class="card"><h3>Pour naviguer</h3><p>Un Mac Apple Silicon, sous macOS 13.3 ou plus récent. Ou Linux en x86_64, Ubuntu 22.04 ou plus récent. 8 Go suffisent.</p></div>
-      <div class="card"><h3>Pour l'agent</h3><p>Un compte Claude ou ChatGPT, ou une clé d'API. Rien d'autre à installer : Ressac télécharge la petite machine isolée de l'agent (environ 450 Mo) au premier usage. Sur Linux, il lui faut KVM.</p></div>
+      <div class="card"><h3>Pour naviguer</h3><p>Un Mac Apple Silicon, sous macOS 13.3 ou plus récent. Ou Linux en x86_64, Ubuntu 22.04 ou plus récent. Ou Windows 11 en x86_64. 8 Go suffisent.</p></div>
+      <div class="card"><h3>Pour l'agent</h3><p>Un compte Claude ou ChatGPT, ou une clé d'API. Rien d'autre à installer : Ressac télécharge la petite machine isolée de l'agent (environ 450 Mo) au premier usage. Sur Linux, il lui faut KVM ; sur Windows, Hyper-V, donc Windows 11 Professionnel, Entreprise ou Éducation (Ressac propose de l'activer).</p></div>
       <div class="card"><h3>Pour l'IA locale</h3><p>Rien à installer. Quand tu actives l'IA, Ressac télécharge une fois son petit modèle de recherche (334 Mo).</p></div>
     </div>
   </section>
@@ -124,8 +124,9 @@
     <div class="cards">
       <div class="card"><h3>macOS · bêta</h3><p>Le DMG, signé et notarié par Apple. macOS 13.3 ou plus récent, Apple Silicon.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Télécharger pour Mac</a></p></div>
       <div class="card"><h3>Linux · alpha</h3><p>L'AppImage, pour x86_64 (Intel ou AMD). Attends-toi à quelques aspérités. Mises à jour via AppImageUpdate, Gear Lever ou AppImageLauncher.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Télécharger pour Linux</a></p></div>
+      <div class="card"><h3>Windows · alpha</h3><p>L'installeur, pour Windows 11 en x86_64. Pas encore signé : SmartScreen avertit, choisis Informations complémentaires › Exécuter quand même. Pas encore de mise à jour automatique : installe la version suivante par-dessus.</p><p class="quick"><a class="btn" href="https://github.com/kodolaHQ/Ressac/releases/latest">Télécharger pour Windows</a></p></div>
     </div>
-    <p class="note">Gratuit et open source. Ressac se met ensuite à jour tout seul. Pendant la bêta, il envoie des rapports de plantage (sans les adresses des pages) pour corriger les bugs ; tu peux couper ça dans Réglages › Confidentialité.</p>
+    <p class="note">Gratuit et open source. Ressac se met ensuite à jour tout seul (sur Windows, pas encore). Pendant la bêta, il envoie des rapports de plantage (sans les adresses des pages) pour corriger les bugs ; tu peux couper ça dans Réglages › Confidentialité.</p>
   </section>
 </div>
 

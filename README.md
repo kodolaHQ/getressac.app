@@ -1,6 +1,6 @@
 # getressac.app
 
-The website of [Ressac](https://github.com/kodolaHQ/Ressac), a browser for macOS and Linux built on Firefox. The beta is public: the site points to the GitHub releases. The invite form is gone; its backend below stays for the requests already received.
+The website of [Ressac](https://github.com/kodolaHQ/Ressac), a browser for macOS, Linux and Windows built on Firefox. The beta is public: the site points to the GitHub releases. The invite form is gone; its backend below stays for the requests already received.
 
 - `public/` — the static site, hand-written HTML and CSS. English at `/`, French at `/fr/`.
 - `functions/api/invite.js` — the Cloudflare Pages Function behind the invite form; logic in `src/invite.js`.
